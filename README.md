@@ -69,19 +69,27 @@ Based on the analysis, we recommend the following strategic actions:
 - Python 3.x
 - PostgreSQL
 - Power BI Desktop
-- Required Python libraries: pandas, psycopg2 (for PostgreSQL connection)
+- Required Python libraries: pandas, SQLAlchemy, psycopg2 (for PostgreSQL connection)
 
 ### Installation
 
 1. Clone this repository
 2. Install required Python packages:
    ```bash
-   pip install pandas psycopg2-binary
+   pip install pandas sqlalchemy psycopg2-binary
    ```
-3. Set up PostgreSQL database and update connection credentials
+3. Set up the PostgreSQL database and configure the password as described below.
 4. Run the Python preprocessing script
 5. Execute SQL queries in PostgreSQL
 6. Open the Power BI dashboard file
+
+### PostgreSQL password
+
+Set `POSTGRES_PASSWORD` in the terminal before launching Jupyter.
+Replace the placeholder with your local PostgreSQL password.
+
+- Bash or Zsh: `export POSTGRES_PASSWORD='your-local-password'`
+- PowerShell: `$env:POSTGRES_PASSWORD = 'your-local-password'`
 
 ## Future Enhancements
 
